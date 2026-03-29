@@ -1,0 +1,13 @@
+{
+  "required_disclaimers": {
+    "performance_claims": "Results may vary based on implementation.",
+    "data_claims": "Based on internal testing as of [date]."
+  },
+  "banned_claims": [
+    "guaranteed",
+    "100%",
+    "risk-free",
+    "no downside"
+  ],
+  "regulatory_notes": "All pricing must include 'starting at' qualifier. No income promises."
+}

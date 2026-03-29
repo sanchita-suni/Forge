@@ -1,0 +1,25 @@
+{
+  "company": "NovaTech",
+  "brand_voice": "confident, clear, human — never salesy or hyperbolic",
+  "banned_terms": [
+    "revolutionary",
+    "best in class",
+    "game-changing",
+    "synergy",
+    "leverage",
+    "disrupt",
+    "cutting-edge",
+    "world-class",
+    "next-gen",
+    "paradigm shift"
+  ],
+  "required_tone": "professional but approachable, use active voice, avoid jargon",
+  "terminology_map": {
+    "product": "platform",
+    "users": "teams",
+    "AI": "intelligence layer",
+    "buy": "get started with"
+  },
+  "max_exclamation_marks": 1,
+  "capitalization_rules": "sentence case for headings, never ALL CAPS"
+}

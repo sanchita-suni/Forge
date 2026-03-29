@@ -1,0 +1,24 @@
+{
+  "blog": {
+    "max_words": 800,
+    "min_words": 400,
+    "requires": ["headline", "subheadline", "body", "cta"],
+    "tone": "educational"
+  },
+  "linkedin": {
+    "max_words": 300,
+    "requires": ["hook", "body", "cta"],
+    "tone": "professional",
+    "notes": "use line breaks for readability, no hashtag spam, max 3 hashtags"
+  },
+  "email": {
+    "max_words": 250,
+    "requires": ["subject_line", "preview_text", "body", "cta"],
+    "tone": "direct and personal"
+  },
+  "twitter": {
+    "max_words": 280,
+    "requires": ["tweet", "optional_thread"],
+    "tone": "punchy and conversational"
+  }
+}

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-openai
+openai
+sqlalchemy
+python-multipart
+pymupdf
+python-docx
+pydantic-settings
+websockets
